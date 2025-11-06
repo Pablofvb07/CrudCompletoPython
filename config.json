@@ -1,0 +1,8 @@
+{
+    "sql_server": {
+      "name_server" :"UPEAULA-31213",
+      "database" :"UDEMYTEST1",
+      "user": "pythonconect",
+      "password": "UDLA"
+    }
+}
